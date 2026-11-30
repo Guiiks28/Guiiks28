@@ -39,6 +39,7 @@
 * **[Samba](https://github.com/Guiiks28/Atelier-Samba)** Remplacement d'un contrôleur de domaine Windows Server et Active Directory par un serveur Linux Debian et Samba.
 * **[Asterisk](https://github.com/Guiiks28/asterisk-debian13-voip)** Ce projet consiste à déployer et configurer un serveur de téléphonie IP (VoIP) basé sur Asterisk 22, compilé depuis ses sources sur une machine virtuelle Debian 13.
 * **[Lab-Stockage-Sauvegarde-Infrastructure](https://github.com/Guiiks28/lab-stockage-sauvegarde-infrastructure)** : Mise en œuvre et documentation de solutions de stockage et de sauvegarde : TrueNAS SCALE (ZFS, SMB/NFS, snapshots), Veeam Backup & Replication (jobs de sauvegarde, restauration de fichiers) et Proxmox Backup Server (intégration Proxmox VE, sauvegarde et restauration de VM et conteneurs). 
+* **[Virtualisation-Infrastructure](https://github.com/Guiiks28/virtualisation-infrastructure)** : Déploiement et administration d'environnements virtualisés avec Proxmox VE et VMware vSphere : configuration de deux hôtes, stockage partagé, migration de machines virtuelles et haute disponibilité (HA).
 ---
 
 ## 🎓 Parcours
