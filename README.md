@@ -25,24 +25,14 @@
 
 ---
 
-## 📌 Repos à la une
+## 🧰 Projets techniques
 
-* **[Write-ups-SupportIT](https://github.com/Guiiks28/write-ups-SupportIT)** : Documentation de mes procédures de dépannage système et réseau.
-* **[Support-incidents-glpi](https://github.com/Guiiks28/support-incidents-glpi)** : Compte-rendu de résolution de tickets GLPI et stratégies de sauvegarde.
-* **[Atelier-proxmox-opnsense-s03](https://github.com/Guiiks28/atelier-proxmox-opnsense-s03)** : Mise en place de Proxmox VE, double NAT iptables, routage OPNsense et VPN WireGuard.
-* **[Atelier-packet-tracer-s03](https://github.com/Guiiks28/atelier-packet-tracer-s03)** : Plan d'adressage, routage statique et DHCP sur Cisco Packet Tracer.
-* **[Documentation-Active-Directory-FSRM](https://github.com/Guiiks28/Documentation-Active-Directory-FSRM)** : Déploiement d'un domaine Active Directory complet et gestion des droits/quotas.
-* **[Secured-infrastructure-labs](https://github.com/Guiiks28/secured-infrastructure-labs)** : Procédures techniques, architectures visuelles et documentations de déploiement d'infrastructures Windows Server sécurisées.
-* **[Exchange-Server](https://github.com/Guiiks28/Exchange-Server)** Procédures d'administration & de sécurisation Microsoft Exchange Server : boîtes partagées, règles de transport, bandeaux anti-phishing et gestion des flux SMTP.
-* **[ADCS-DHCP](https://github.com/Guiiks28/ADCS-DHCP)** Autorité de certification d'entreprise & Adressage réseau.
-* **[Linux-Mail-Service](https://github.com/Guiiks28/Linux-Mail-Service)** Administration d'un Service Linux (Postfix / Dovecot & Troubleshooting Journalctl).
-* **[Samba](https://github.com/Guiiks28/Atelier-Samba)** Remplacement d'un contrôleur de domaine Windows Server et Active Directory par un serveur Linux Debian et Samba.
-* **[Asterisk](https://github.com/Guiiks28/asterisk-debian13-voip)** Ce projet consiste à déployer et configurer un serveur de téléphonie IP (VoIP) basé sur Asterisk 22, compilé depuis ses sources sur une machine virtuelle Debian 13.
-* **[Virtualisation-Infrastructure](https://github.com/Guiiks28/virtualisation-infrastructure)** : Déploiement et administration d'environnements virtualisés avec Proxmox VE et VMware vSphere : configuration de deux hôtes, stockage partagé, migration de machines virtuelles et haute disponibilité (HA).
-* **[Lab-Stockage-Sauvegarde-Infrastructure](https://github.com/Guiiks28/lab-stockage-sauvegarde-infrastructure)** : Mise en œuvre et documentation de solutions de stockage et de sauvegarde : TrueNAS SCALE (ZFS, SMB/NFS, snapshots), Veeam Backup & Replication (jobs de sauvegarde, restauration de fichiers) et Proxmox Backup Server (intégration Proxmox VE, sauvegarde et restauration de VM et conteneurs). 
-* **[Infrastructure-Supervision](https://github.com/Guiiks28/infrastructure-supervision)** : Déploiement et configuration de trois solutions de supervision informatique : Zabbix, Nagios Core et Prometheus/Grafana. Collecte de métriques, surveillance des hôtes et services, gestion des alertes et création de tableaux de bord.
-* **[SB04-scripts-infra](https://github.com/Guiiks28/SB04-scripts-infra)** : Scripts d'administration Bash et PowerShell, automatisation Active Directory et déploiement d'une infrastructure avec Terraform, Ansible et Nginx.
-
+* **[Infrastructure-Supervision](https://github.com/Guiiks28/infrastructure-supervision)** : Déploiement de Zabbix, Nagios et Prometheus/Grafana. Collecte de métriques, supervision des services, alertes et tableaux de bord.
+* **[SB04-scripts-infra](https://github.com/Guiiks28/SB04-scripts-infra)** : Automatisation de tâches d'administration avec Bash et PowerShell, et déploiement d'une infrastructure avec Terraform, Ansible et Nginx.
+* **[Atelier-proxmox-opnsense-s03](https://github.com/Guiiks28/atelier-proxmox-opnsense-s03)** : Virtualisation Proxmox VE, routage avec OPNsense, règles NAT et mise en place d'un VPN WireGuard.
+* **[Documentation-Active-Directory-FSRM](https://github.com/Guiiks28/Documentation-Active-Directory-FSRM)** : Déploiement et administration d'un domaine Active Directory : utilisateurs, groupes, OU, GPO, DNS, permissions et quotas.
+* **[Lab-Stockage-Sauvegarde-Infrastructure](https://github.com/Guiiks28/lab-stockage-sauvegarde-infrastructure)** : Stockage avec TrueNAS SCALE, snapshots ZFS, sauvegardes et restaurations avec Veeam et Proxmox Backup Server.
+* **[Virtualisation-Infrastructure](https://github.com/Guiiks28/virtualisation-infrastructure)** : Administration d'environnements Proxmox VE et VMware vSphere, stockage partagé, migration de machines virtuelles et haute disponibilité (HA).
 ---
 
 ## 🎓 Parcours
