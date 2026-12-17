@@ -41,6 +41,7 @@
 * **[Virtualisation-Infrastructure](https://github.com/Guiiks28/virtualisation-infrastructure)** : Déploiement et administration d'environnements virtualisés avec Proxmox VE et VMware vSphere : configuration de deux hôtes, stockage partagé, migration de machines virtuelles et haute disponibilité (HA).
 * **[Lab-Stockage-Sauvegarde-Infrastructure](https://github.com/Guiiks28/lab-stockage-sauvegarde-infrastructure)** : Mise en œuvre et documentation de solutions de stockage et de sauvegarde : TrueNAS SCALE (ZFS, SMB/NFS, snapshots), Veeam Backup & Replication (jobs de sauvegarde, restauration de fichiers) et Proxmox Backup Server (intégration Proxmox VE, sauvegarde et restauration de VM et conteneurs). 
 * **[Infrastructure-Supervision](https://github.com/Guiiks28/infrastructure-supervision)** : Déploiement et configuration de trois solutions de supervision informatique : Zabbix, Nagios Core et Prometheus/Grafana. Collecte de métriques, surveillance des hôtes et services, gestion des alertes et création de tableaux de bord.
+* **[SB04-scripts-infra](https://github.com/Guiiks28/SB04-scripts-infra)** : Scripts d'administration Bash et PowerShell, automatisation Active Directory et déploiement d'une infrastructure avec Terraform, Ansible et Nginx.
 
 ---
 
