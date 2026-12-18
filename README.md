@@ -28,6 +28,7 @@
 ## 🧰 Projets techniques
 
 * **[Infrastructure-Supervision](https://github.com/Guiiks28/infrastructure-supervision)** : Déploiement de Zabbix, Nagios et Prometheus/Grafana. Collecte de métriques, supervision des services, alertes et tableaux de bord.
+* **[MariaDB — Sauvegarde, restauration & réplication](https://github.com/Guiiks28/mariadb-backup-replication)** : Mise en place de deux serveurs MariaDB sous Debian 13, sauvegarde logique à chaud, analyse des journaux binaires, étude du PITR et configuration d'une réplication asynchrone maître-réplica.
 * **[SB04-scripts-infra](https://github.com/Guiiks28/SB04-scripts-infra)** : Automatisation de tâches d'administration avec Bash et PowerShell, et déploiement d'une infrastructure avec Terraform, Ansible et Nginx.
 * **[Atelier-proxmox-opnsense-s03](https://github.com/Guiiks28/atelier-proxmox-opnsense-s03)** : Virtualisation Proxmox VE, routage avec OPNsense, règles NAT et mise en place d'un VPN WireGuard.
 * **[Documentation-Active-Directory-FSRM](https://github.com/Guiiks28/Documentation-Active-Directory-FSRM)** : Déploiement et administration d'un domaine Active Directory : utilisateurs, groupes, OU, GPO, DNS, permissions et quotas.
