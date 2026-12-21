@@ -34,8 +34,6 @@
 * **[Documentation-Active-Directory-FSRM](https://github.com/Guiiks28/Documentation-Active-Directory-FSRM)** : Déploiement et administration d'un domaine Active Directory : utilisateurs, groupes, OU, GPO, DNS, permissions et quotas.
 * **[Lab-Stockage-Sauvegarde-Infrastructure](https://github.com/Guiiks28/lab-stockage-sauvegarde-infrastructure)** : Stockage avec TrueNAS SCALE, snapshots ZFS, sauvegardes et restaurations avec Veeam et Proxmox Backup Server.
 * **[Virtualisation-Infrastructure](https://github.com/Guiiks28/virtualisation-infrastructure)** : Administration d'environnements Proxmox VE et VMware vSphere, stockage partagé, migration de machines virtuelles ; haute disponibilité (HA) étudiée en conditions de laboratoire, non mise en pratique en production.
----
-
 * **[Réseau Paris-Lyon — Segmentation VLAN](https://github.com/Guiiks28/reseau-paris-lyon-vlan)** : Maquette Cisco Packet Tracer deux sites, 7 switches, segmentation VLAN open-space, administration, serveurs et management, trunks 802.1Q restreints, tests de connectivité et d'isolation.
 * **[Atelier nginx — Reverse proxy et TLS](https://github.com/Guiiks28/atelier-nginx-reverse-proxy-tls)** : Deux applications locales derrière un reverse proxy nginx, hôtes virtuels, refus des noms inconnus, en-têtes X-Forwarded-For, HTTPS avec chaîne de certificats complète, durcissement et journaux séparés par site.
 * **[Asterisk — VoIP sous Debian 13](https://github.com/Guiiks28/asterisk-debian13-voip)** : Installation et configuration d'un serveur de téléphonie IP Asterisk, captures des étapes de mise en place.
